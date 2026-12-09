@@ -32,70 +32,70 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | CHF | monthly_average | 0.22813 |
-| AED | CHF | reference | 0.2348287 |
+| AED | CHF | reference | 0.2347315 |
 | ALL | CHF | monthly_average | 0.010321 |
-| ALL | CHF | reference | 0.0104806 |
+| ALL | CHF | reference | 0.010505 |
 | ARS | CHF | monthly_average | 0.0005 |
 | ARS | CHF | reference | 0.00054 |
 | AUD | CHF | monthly_average | 0.5761 |
-| AUD | CHF | reference | 0.56733 |
+| AUD | CHF | reference | 0.56587 |
 | AZN | CHF | monthly_average | 0.4928 |
-| AZN | CHF | reference | 0.50728 |
+| AZN | CHF | reference | 0.50705 |
 | BAM | CHF | monthly_average | 0.476013 |
-| BAM | CHF | reference | 0.4771944 |
+| BAM | CHF | reference | 0.4790651 |
 | BDT | CHF | monthly_average | 0.006772 |
-| BDT | CHF | reference | 0.0069616 |
+| BDT | CHF | reference | 0.006936 |
 | BHD | CHF | monthly_average | 2.2305 |
-| BHD | CHF | reference | 2.30104 |
+| BHD | CHF | reference | 2.29794 |
 | BRL | CHF | monthly_average | 0.150687 |
-| BRL | CHF | reference | 0.1512396 |
+| BRL | CHF | reference | 0.1516689 |
 | CAD | CHF | monthly_average | 0.5923 |
-| CAD | CHF | reference | 0.60583 |
+| CAD | CHF | reference | 0.60427 |
 | CLP | CHF | monthly_average | 0.0008458 |
-| CLP | CHF | reference | 0.00083479 |
+| CLP | CHF | reference | 0.0008385 |
 | CNY | CHF | monthly_average | 0.125639 |
-| CNY | CHF | reference | 0.129321 |
+| CNY | CHF | reference | 0.12921 |
 | COP | CHF | monthly_average | 0.00025836 |
-| COP | CHF | reference | 0.000249591 |
+| COP | CHF | reference | 0.000248814 |
 | CRC | CHF | monthly_average | 0.0018594 |
-| CRC | CHF | reference | 0.00195117 |
+| CRC | CHF | reference | 0.00195136 |
 | CZK | CHF | monthly_average | 0.038219 |
-| CZK | CHF | reference | 0.0382513 |
+| CZK | CHF | reference | 0.0383764 |
 | DKK | CHF | monthly_average | 0.124486 |
-| DKK | CHF | reference | 0.1247966 |
+| DKK | CHF | reference | 0.1252713 |
 | DOP | CHF | monthly_average | 0.014149 |
-| DOP | CHF | reference | 0.0144882 |
+| DOP | CHF | reference | 0.0144863 |
 | DZD | CHF | monthly_average | 0.006216 |
-| DZD | CHF | reference | 0.0062793 |
+| DZD | CHF | reference | 0.006292 |
 | EGP | CHF | monthly_average | 0.015396 |
-| EGP | CHF | reference | 0.0162241 |
+| EGP | CHF | reference | 0.0159707 |
 | ETB | CHF | monthly_average | 0.005166 |
-| ETB | CHF | reference | 0.0052542 |
+| ETB | CHF | reference | 0.0052925 |
 | EUR | CHF | monthly_average | 0.9305 |
-| EUR | CHF | reference | 0.93263 |
+| EUR | CHF | reference | 0.93617 |
 | GBP | CHF | monthly_average | 1.1138 |
-| GBP | CHF | reference | 1.11894 |
+| GBP | CHF | reference | 1.1191 |
 | GEL | CHF | monthly_average | 0.326684 |
-| GEL | CHF | reference | 0.3364827 |
+| GEL | CHF | reference | 0.3363252 |
 | GTQ | CHF | monthly_average | 0.113033 |
-| GTQ | CHF | reference | 0.1165477 |
+| GTQ | CHF | reference | 0.1164183 |
 | HKD | CHF | monthly_average | 0.10678 |
-| HKD | CHF | reference | 0.1100597 |
+| HKD | CHF | reference | 0.109989 |
 | HNL | CHF | monthly_average | 0.031852 |
-| HNL | CHF | reference | 0.0329144 |
+| HNL | CHF | reference | 0.0331369 |
 | HUF | CHF | monthly_average | 0.0025435 |
-| HUF | CHF | reference | 0.00252796 |
+| HUF | CHF | reference | 0.0025413 |
 | IDR | CHF | monthly_average | 0.00004614 |
-| IDR | CHF | reference | 0.000046874 |
+| IDR | CHF | reference | 0.000046965 |
 | ILS | CHF | monthly_average | 0.2637 |
-| ILS | CHF | reference | 0.26381 |
+| ILS | CHF | reference | 0.26145 |
 | INR | CHF | monthly_average | 0.008895 |
-| INR | CHF | reference | 0.0092816 |
+| INR | CHF | reference | 0.0092981 |
 
 </details>
 
