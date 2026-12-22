@@ -32,70 +32,70 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | CHF | monthly_average | 0.22813 |
-| AED | CHF | reference | 0.2383768 |
+| AED | CHF | reference | 0.2387682 |
 | ALL | CHF | monthly_average | 0.010321 |
-| ALL | CHF | reference | 0.0105504 |
+| ALL | CHF | reference | 0.0105079 |
 | ARS | CHF | monthly_average | 0.0005 |
-| ARS | CHF | reference | 0.00055 |
+| ARS | CHF | reference | 0.00054 |
 | AUD | CHF | monthly_average | 0.5761 |
-| AUD | CHF | reference | 0.56618 |
+| AUD | CHF | reference | 0.5679 |
 | AZN | CHF | monthly_average | 0.4928 |
-| AZN | CHF | reference | 0.51495 |
+| AZN | CHF | reference | 0.51579 |
 | BAM | CHF | monthly_average | 0.476013 |
-| BAM | CHF | reference | 0.480522 |
+| BAM | CHF | reference | 0.4788275 |
 | BDT | CHF | monthly_average | 0.006772 |
-| BDT | CHF | reference | 0.0070869 |
+| BDT | CHF | reference | 0.0070589 |
 | BHD | CHF | monthly_average | 2.2305 |
-| BHD | CHF | reference | 2.33855 |
+| BHD | CHF | reference | 2.33479 |
 | BRL | CHF | monthly_average | 0.150687 |
-| BRL | CHF | reference | 0.1545411 |
+| BRL | CHF | reference | 0.1544472 |
 | CAD | CHF | monthly_average | 0.5923 |
-| CAD | CHF | reference | 0.60709 |
+| CAD | CHF | reference | 0.60858 |
 | CLP | CHF | monthly_average | 0.0008458 |
-| CLP | CHF | reference | 0.00086456 |
+| CLP | CHF | reference | 0.00086644 |
 | CNY | CHF | monthly_average | 0.125639 |
-| CNY | CHF | reference | 0.130531 |
+| CNY | CHF | reference | 0.1307633 |
 | COP | CHF | monthly_average | 0.00025836 |
-| COP | CHF | reference | 0.000253348 |
+| COP | CHF | reference | 0.000255116 |
 | CRC | CHF | monthly_average | 0.0018594 |
-| CRC | CHF | reference | 0.00198888 |
+| CRC | CHF | reference | 0.00198609 |
 | CZK | CHF | monthly_average | 0.038219 |
-| CZK | CHF | reference | 0.0383782 |
+| CZK | CHF | reference | 0.0382774 |
 | DKK | CHF | monthly_average | 0.124486 |
-| DKK | CHF | reference | 0.1256339 |
+| DKK | CHF | reference | 0.1252329 |
 | DOP | CHF | monthly_average | 0.014149 |
-| DOP | CHF | reference | 0.0147344 |
+| DOP | CHF | reference | 0.0147013 |
 | DZD | CHF | monthly_average | 0.006216 |
-| DZD | CHF | reference | 0.0063233 |
+| DZD | CHF | reference | 0.0063117 |
 | EGP | CHF | monthly_average | 0.015396 |
-| EGP | CHF | reference | 0.0161775 |
+| EGP | CHF | reference | 0.0161694 |
 | ETB | CHF | monthly_average | 0.005166 |
-| ETB | CHF | reference | 0.0054184 |
+| ETB | CHF | reference | 0.005423 |
 | EUR | CHF | monthly_average | 0.9305 |
-| EUR | CHF | reference | 0.93918 |
+| EUR | CHF | reference | 0.93618 |
 | GBP | CHF | monthly_average | 1.1138 |
-| GBP | CHF | reference | 1.11989 |
+| GBP | CHF | reference | 1.12011 |
 | GEL | CHF | monthly_average | 0.326684 |
-| GEL | CHF | reference | 0.3428375 |
+| GEL | CHF | reference | 0.3425595 |
 | GTQ | CHF | monthly_average | 0.113033 |
-| GTQ | CHF | reference | 0.1183461 |
+| GTQ | CHF | reference | 0.1181168 |
 | HKD | CHF | monthly_average | 0.10678 |
-| HKD | CHF | reference | 0.1117161 |
+| HKD | CHF | reference | 0.111908 |
 | HNL | CHF | monthly_average | 0.031852 |
-| HNL | CHF | reference | 0.0337883 |
+| HNL | CHF | reference | 0.0336602 |
 | HUF | CHF | monthly_average | 0.0025435 |
-| HUF | CHF | reference | 0.00256969 |
+| HUF | CHF | reference | 0.00256084 |
 | IDR | CHF | monthly_average | 0.00004614 |
-| IDR | CHF | reference | 0.000047569 |
+| IDR | CHF | reference | 0.000047591 |
 | ILS | CHF | monthly_average | 0.2637 |
-| ILS | CHF | reference | 0.26395 |
+| ILS | CHF | reference | 0.26514 |
 | INR | CHF | monthly_average | 0.008895 |
-| INR | CHF | reference | 0.0094876 |
+| INR | CHF | reference | 0.0094927 |
 
 </details>
 
