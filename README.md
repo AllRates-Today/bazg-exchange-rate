@@ -32,70 +32,70 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Swiss Federal Office for Customs and Border Security — 144 rates, first 60 shown. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | CHF | monthly_average | 0.22813 |
-| AED | CHF | reference | 0.2387682 |
+| AED | CHF | reference | 0.2384317 |
 | ALL | CHF | monthly_average | 0.010321 |
-| ALL | CHF | reference | 0.0105079 |
+| ALL | CHF | reference | 0.0105123 |
 | ARS | CHF | monthly_average | 0.0005 |
 | ARS | CHF | reference | 0.00054 |
 | AUD | CHF | monthly_average | 0.5761 |
-| AUD | CHF | reference | 0.5679 |
+| AUD | CHF | reference | 0.56799 |
 | AZN | CHF | monthly_average | 0.4928 |
-| AZN | CHF | reference | 0.51579 |
+| AZN | CHF | reference | 0.51507 |
 | BAM | CHF | monthly_average | 0.476013 |
-| BAM | CHF | reference | 0.4788275 |
+| BAM | CHF | reference | 0.4786099 |
 | BDT | CHF | monthly_average | 0.006772 |
-| BDT | CHF | reference | 0.0070589 |
+| BDT | CHF | reference | 0.0070343 |
 | BHD | CHF | monthly_average | 2.2305 |
-| BHD | CHF | reference | 2.33479 |
+| BHD | CHF | reference | 2.33242 |
 | BRL | CHF | monthly_average | 0.150687 |
-| BRL | CHF | reference | 0.1544472 |
+| BRL | CHF | reference | 0.1552014 |
 | CAD | CHF | monthly_average | 0.5923 |
-| CAD | CHF | reference | 0.60858 |
+| CAD | CHF | reference | 0.60905 |
 | CLP | CHF | monthly_average | 0.0008458 |
-| CLP | CHF | reference | 0.00086644 |
+| CLP | CHF | reference | 0.00087275 |
 | CNY | CHF | monthly_average | 0.125639 |
-| CNY | CHF | reference | 0.1307633 |
+| CNY | CHF | reference | 0.1305611 |
 | COP | CHF | monthly_average | 0.00025836 |
-| COP | CHF | reference | 0.000255116 |
+| COP | CHF | reference | 0.000256995 |
 | CRC | CHF | monthly_average | 0.0018594 |
-| CRC | CHF | reference | 0.00198609 |
+| CRC | CHF | reference | 0.00198195 |
 | CZK | CHF | monthly_average | 0.038219 |
-| CZK | CHF | reference | 0.0382774 |
+| CZK | CHF | reference | 0.038298 |
 | DKK | CHF | monthly_average | 0.124486 |
-| DKK | CHF | reference | 0.1252329 |
+| DKK | CHF | reference | 0.1251047 |
 | DOP | CHF | monthly_average | 0.014149 |
-| DOP | CHF | reference | 0.0147013 |
+| DOP | CHF | reference | 0.0146319 |
 | DZD | CHF | monthly_average | 0.006216 |
 | DZD | CHF | reference | 0.0063117 |
 | EGP | CHF | monthly_average | 0.015396 |
-| EGP | CHF | reference | 0.0161694 |
+| EGP | CHF | reference | 0.0162279 |
 | ETB | CHF | monthly_average | 0.005166 |
-| ETB | CHF | reference | 0.005423 |
+| ETB | CHF | reference | 0.0054131 |
 | EUR | CHF | monthly_average | 0.9305 |
-| EUR | CHF | reference | 0.93618 |
+| EUR | CHF | reference | 0.93552 |
 | GBP | CHF | monthly_average | 1.1138 |
-| GBP | CHF | reference | 1.12011 |
+| GBP | CHF | reference | 1.1164 |
 | GEL | CHF | monthly_average | 0.326684 |
-| GEL | CHF | reference | 0.3425595 |
+| GEL | CHF | reference | 0.3422464 |
 | GTQ | CHF | monthly_average | 0.113033 |
-| GTQ | CHF | reference | 0.1181168 |
+| GTQ | CHF | reference | 0.1180202 |
 | HKD | CHF | monthly_average | 0.10678 |
-| HKD | CHF | reference | 0.111908 |
+| HKD | CHF | reference | 0.1117767 |
 | HNL | CHF | monthly_average | 0.031852 |
-| HNL | CHF | reference | 0.0336602 |
+| HNL | CHF | reference | 0.0333507 |
 | HUF | CHF | monthly_average | 0.0025435 |
-| HUF | CHF | reference | 0.00256084 |
+| HUF | CHF | reference | 0.00256471 |
 | IDR | CHF | monthly_average | 0.00004614 |
-| IDR | CHF | reference | 0.000047591 |
+| IDR | CHF | reference | 0.000047521 |
 | ILS | CHF | monthly_average | 0.2637 |
-| ILS | CHF | reference | 0.26514 |
+| ILS | CHF | reference | 0.26468 |
 | INR | CHF | monthly_average | 0.008895 |
-| INR | CHF | reference | 0.0094927 |
+| INR | CHF | reference | 0.0094718 |
 
 </details>
 
